@@ -74,7 +74,7 @@ Open the file you want to edit: `:e popup.js` (or `vimlm popup.js` in terminal)
 
 Make a selection and press `Ctrl-l` and ask a specific question about the selected code:
 ```
-VimLM: how to get rid of html tags from item.content
+how to get rid of html tags from item.content
 ```
 
 ![](https://raw.githubusercontent.com/JosefAlbers/VimLM/main/assets/0100.png)
@@ -84,6 +84,8 @@ VimLM: how to get rid of html tags from item.content
 When you see a solution you like, press `Ctrl-p` to apply the suggested code fix directly to your selection.
 
 ![](https://raw.githubusercontent.com/JosefAlbers/VimLM/main/assets/0120.png)
+
+We have two options to choose from. Let's try the first one saved in the *a* register:
 
 ![](https://raw.githubusercontent.com/JosefAlbers/VimLM/main/assets/0130.png)
 
@@ -139,7 +141,3 @@ By default, VimLM uses an uncensored Llama 3.2 3B model with token limit of 2000
 ```
 
 Save to `~/vimlm/cfg.json` and restart VimLM.
-
-## Conclusion
-
-Vim's efficiency and LLM capabilities are a perfect match. VimLM bridges this gap, giving you AI assistance without leaving your favorite editor. Whether you're writing code, fixing bugs, or exploring new frameworks, VimLM helps you stay in flow while leveraging AI power.
